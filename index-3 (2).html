@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#833ab4">
+  <title>Instagram — Selamat Datang</title>
+  <style>
+    :root { --pink:#e1306c; --purple:#833ab4; --orange:#fd1d1d; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; min-height: 100vh; color: #262626;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(145deg, #fdf0f7 0%, #fff 48%, #fff1e9 100%);
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 5; padding: 17px 22px;
+      background: rgba(255,255,255,.88); backdrop-filter: blur(12px);
+      border-bottom: 1px solid #eee; text-align: center;
+      font-size: 23px; font-weight: 800; letter-spacing: -.8px;
+    }
+    .brand {
+      background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    main { width: min(92%, 520px); margin: 0 auto; }
+    .hero { min-height: 86vh; display: grid; place-items: center; text-align: center; padding: 55px 10px; }
+    .panel {
+      width: 100%; padding: 34px 25px; border-radius: 28px;
+      background: rgba(255,255,255,.9); box-shadow: 0 18px 55px rgba(131,58,180,.12);
+      border: 1px solid rgba(225,48,108,.12);
+    }
+    .ig-icon {
+      width: 86px; height: 86px; margin: 0 auto 22px; border-radius: 25px;
+      display: grid; place-items: center;
+      background: linear-gradient(45deg, #feda75 0%, #fa7e1e 25%, #d62976 55%, #962fbf 78%, #4f5bd5 100%);
+      box-shadow: 0 9px 24px rgba(214,41,118,.25);
+    }
+    .ig-camera { width: 55px; height: 55px; display: block; }
+    .ig-button-icon { width: 21px; height: 21px; display: block; flex: 0 0 auto; }
+    h1 { margin: 0 0 12px; font-size: clamp(30px, 8vw, 42px); }
+    p { color: #68616a; line-height: 1.7; }
+    .button {
+      display: inline-flex; justify-content: center; align-items: center; gap: 10px;
+      width: 100%; max-width: 310px; margin-top: 18px; padding: 15px 22px;
+      color: white; text-decoration: none; font-weight: 700; border-radius: 14px;
+      background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf);
+      box-shadow: 0 8px 20px rgba(214,41,118,.22); transition: transform .2s;
+    }
+    .button:active { transform: scale(.97); }
+    .section { min-height: 75vh; display: grid; place-items: center; padding: 45px 0; text-align: center; }
+    .section .panel { padding: 32px 24px; }
+    .step { display: inline-grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; color: white; font-weight: 800; background: var(--purple); margin-bottom: 12px; }
+    .hint { font-size: 13px; color: #8b818c; margin-top: 22px; }
+    footer { text-align: center; padding: 25px 12px 35px; font-size: 12px; color: #999; }
+  </style>
+</head>
+<body>
+  <header class="topbar"><span class="brand">Instagram</span></header>
+
+  <main>
+    <section class="hero">
+      <div class="panel">
+        <div class="ig-icon" aria-hidden="true">
+          <svg class="ig-camera" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="7" y="7" width="50" height="50" rx="14" stroke="white" stroke-width="5"/>
+            <circle cx="32" cy="32" r="12" stroke="white" stroke-width="5"/>
+            <circle cx="47" cy="17" r="3.5" fill="white"/>
+          </svg>
+        </div>
+        <h1>Selamat Datang</h1>
+        <p>Tempat berbagi momen, cerita, foto, dan video. Jelajahi halaman ini untuk menemukan tautan yang sudah disiapkan.</p>
+        <a class="button" href="https://vt.tokopedia.com/t/ZS95Ft8CmaCu1-80PKV/" target="_blank" rel="noopener noreferrer">
+          <svg class="ig-button-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect x="7" y="7" width="50" height="50" rx="14" stroke="white" stroke-width="6"/>
+            <circle cx="32" cy="32" r="12" stroke="white" stroke-width="6"/>
+            <circle cx="47" cy="17" r="3.5" fill="white"/>
+          </svg> Buka Instagram
+        </a>
+        <p class="hint">Gulir ke bawah untuk melanjutkan ↓</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="panel">
+        <div class="step">1</div>
+        <h2>Terus jelajahi</h2>
+        <p>Geser halaman ke bawah untuk membaca bagian berikutnya.</p>
+        <p class="hint">Satu kali scroll lagi untuk menuju bagian terakhir.</p>
+      </div>
+    </section>
+
+    <section class="section" id="tautan">
+      <div class="panel">
+        <div class="step">2</div>
+        <h2>Link sudah tersedia!</h2>
+        <p>Tekan tombol di bawah untuk membuka tautan Tokopedia.</p>
+        <a class="button" href="https://vt.tokopedia.com/t/ZS95Ft8CmaCu1-80PKV/" target="_blank" rel="noopener noreferrer">
+          <svg class="ig-button-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect x="7" y="7" width="50" height="50" rx="14" stroke="white" stroke-width="6"/>
+            <circle cx="32" cy="32" r="12" stroke="white" stroke-width="6"/>
+            <circle cx="47" cy="17" r="3.5" fill="white"/>
+          </svg> Lanjutkan ke Instagram
+        </a>
+        <p class="hint">Tombol ini membuka tautan Tokopedia yang disediakan.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Halaman demo • Instagram adalah merek dagang Meta</footer>
+</body>
+</html>
